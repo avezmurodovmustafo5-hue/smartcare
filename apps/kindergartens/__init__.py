@@ -1,0 +1,1 @@
+default_app_config = 'apps.kindergartens.apps.KindergartensConfig'
